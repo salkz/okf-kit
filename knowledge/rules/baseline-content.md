@@ -35,7 +35,10 @@ One version covers the tool and the baseline.
 | wording, fixes | patch |
 
 `okf status` tells agents elsewhere to stop and ask the owner on a major
-version, so the choice matters.
+version, so the choice matters. The release workflow takes the version
+from the commits' types, so the type is the choice: a breaking change
+(`feat!:`, or a `BREAKING CHANGE:` footer) for major, `feat` for minor,
+anything else for patch; see [cut a release](../playbooks/release.md).
 
 # Editing
 

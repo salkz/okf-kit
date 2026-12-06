@@ -49,6 +49,10 @@ Knowledge Format bundle: markdown concepts with YAML frontmatter.
   `internal/`, errors returned and wrapped rather than panics, every
   exported identifier and package with a doc comment, table-driven tests
   using only the `testing` package.
-- Tagging a release publishes it to every repository that updates. Tag
-  only when the owner asked for that release; see
+- A merge to `main` that changes what the kit ships releases it to every
+  repository that updates, at a version taken from the commits'
+  Conventional Commits types: a breaking change is major, `feat` minor,
+  anything else patch. Type each commit by the version table in
+  [what belongs in the baseline](knowledge/rules/baseline-content.md),
+  and push a tag by hand only when the owner asked for that release; see
   [cut a release](knowledge/playbooks/release.md).
