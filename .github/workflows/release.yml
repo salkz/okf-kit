@@ -53,6 +53,10 @@ jobs:
         uses: mathieudutour/github-tag-action@af99e60ce8132224b8e6ebab5023449fe256ed46 # v7
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          # By default a commit with [skip-release] or [no-release] in its
+          # message is left out, and a merge of only such commits would
+          # then get no tag and fail: every commit counts here.
+          ignore_keywords: ""
       - name: Version
         env:
           NEW_TAG: ${{ steps.tag.outputs.new_tag }}

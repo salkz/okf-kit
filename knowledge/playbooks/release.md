@@ -29,7 +29,8 @@ sources:
    release workflow tests it, tags the next version from the commits
    since the last tag, builds the binaries, pushes the image as
    `ghcr.io/salkz/okf-kit:<tag>` and `:latest`, and creates the GitHub
-   release.[^workflow] A merge of anything else ships with the next one.
+   release.[^workflow] A merge of anything else ships with the next one,
+   and merges made while a release runs go out together in the next.
 4. If a run fails, re-run it. One that failed after pushing its tag
    publishes that tag.
 
